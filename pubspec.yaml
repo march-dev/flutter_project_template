@@ -22,7 +22,7 @@ dependencies:
   provider: ^6.1.5+1
 
   # state management
-  mobx: ^2.6.0
+  mobx: ^2.7.0
   flutter_mobx: ^2.3.0
 
   # storage
