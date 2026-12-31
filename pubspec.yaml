@@ -23,7 +23,7 @@ dependencies:
 
   # state management
   mobx: ^2.6.0
-  flutter_mobx: ^2.3.0
+  flutter_mobx: ^2.5.1
 
   # storage
   cross_local_storage: ^3.1.0
